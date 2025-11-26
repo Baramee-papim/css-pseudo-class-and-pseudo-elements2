@@ -1,1 +1,12 @@
 /* Start coding here */
+input:disabled{
+    background-color: lightgray;
+}
+
+input:hover{
+    background-color: khaki;
+}
+
+button:hover{
+    background-color: pink;
+}
