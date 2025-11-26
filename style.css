@@ -4,9 +4,9 @@ input:disabled{
 }
 
 input:hover{
-    background-color: khaki;
+    border-color: khaki;
 }
 
 button:hover{
-    background-color: pink;
+    color: pink;
 }
